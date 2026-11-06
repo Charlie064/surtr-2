@@ -1,0 +1,60 @@
+# ---------- KiCad ----------
+# Lock files (e.g. ~surtr-2.kicad_sch.lck)
+*.lck
+~*
+
+# Per-user settings (open sheets, layer visibility) - differ between people
+*.kicad_prl
+
+# Backups and caches
+*-backups/
+*.bak
+*.bck
+*-bak
+_autosave-*
+fp-info-cache
+*-cache.lib
+*-rescue.lib
+\#auto_saved_files\#
+.history/
+_restore_backup_*/
+
+# Generated outputs - regenerate from the PCB, never commit
+*.gbr
+*.drl
+*.pos
+*.net
+*.dsn
+*.ses
+*-erc.rpt
+*-drc.rpt
+gerbers/
+production/
+jlcpcb/gerber/
+jlcpcb/production_files/
+
+# ---------- STM32CubeIDE ----------
+# Build output
+firmware/*/Debug/
+firmware/*/Release/
+
+# Per-machine files
+# language.settings.xml holds a hash of the local toolchain env, rewritten on every PC
+firmware/*/.settings/language.settings.xml
+# SFR (register) view state, UI only
+firmware/*/.settings/com.st.stm32cube.ide.mcu.sfrview.prefs
+# Debug launch configs store the local ST-Link serial number
+*.launch
+# Workspace folders, if a workspace is ever created inside the repo
+.metadata/
+RemoteSystemsTempFiles/
+
+# ---------- Local only ----------
+# Local-only project context - never commit
+EXTRA_CONTEXT.md
+CLAUDE.md
+TODO.md
+# Reference clone of the Surtr-1 KiCad project (own git repo)
+docs/surtr-hardware/
+.vscode/
+.DS_Store

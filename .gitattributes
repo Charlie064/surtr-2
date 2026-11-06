@@ -1,0 +1,15 @@
+# Normalize line endings so Windows and Linux checkouts don't produce whole-file diffs
+* text=auto eol=lf
+
+# Windows scripts need CRLF
+*.bat text eol=crlf
+
+# Binary - never diff or merge
+*.step binary
+*.stp binary
+*.wrl binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.db binary
