@@ -50,11 +50,9 @@ firmware/*/.settings/com.st.stm32cube.ide.mcu.sfrview.prefs
 RemoteSystemsTempFiles/
 
 # ---------- Local only ----------
-# Local-only project context - never commit
-EXTRA_CONTEXT.md
+# Claude Code instructions (must stay in the root to auto-load)
 CLAUDE.md
-TODO.md
-# Reference clone of the Surtr-1 KiCad project (own git repo)
-docs/surtr-hardware/
+# Notes, old-project context, Surtr-1 reference clone
+internal/
 .vscode/
 .DS_Store

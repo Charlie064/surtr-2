@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "EasyEDA") (type "KiCad") (uri "${KIPRJMOD}/EasyEDA.pretty") (options "") (descr "EasyEDA / LCSC imports"))
+	(lib (name "Logos") (type "KiCad") (uri "${KIPRJMOD}/Logos.pretty") (options "") (descr "Surtr and AESIR silkscreen logos"))
+)
