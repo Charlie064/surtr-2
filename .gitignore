@@ -49,10 +49,6 @@ firmware/*/.settings/com.st.stm32cube.ide.mcu.sfrview.prefs
 .metadata/
 RemoteSystemsTempFiles/
 
-# ---------- Local only ----------
-# Claude Code instructions (must stay in the root to auto-load)
-CLAUDE.md
-# Notes, old-project context, Surtr-1 reference clone
-internal/
+# ---------- Editor and OS ----------
 .vscode/
 .DS_Store
