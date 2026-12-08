@@ -1,0 +1,52 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "491f5520-f43d-44cc-ad46-8dc68c123e20")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "FDCAN1_TX"
+		(shape input)
+		(at 50.8 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0747dde0-86ef-4d5d-b6c3-6901c479f65b")
+	)
+	(hierarchical_label "FDCAN1_RX"
+		(shape output)
+		(at 50.8 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "54a5be48-5c6f-4e83-8238-e67fb22264c5")
+	)
+	(hierarchical_label "FDCAN2_RX"
+		(shape output)
+		(at 50.8 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "85c92d7b-ba0f-43d6-ba7f-07c3f7255ed6")
+	)
+	(hierarchical_label "FDCAN2_TX"
+		(shape input)
+		(at 50.8 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fdb80cfa-a1f6-4644-8e5f-9b9625c5c71d")
+	)
+)
